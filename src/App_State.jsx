@@ -5,11 +5,15 @@ export const profile = {
   tagline:
     "Turning ideas into reality through code, creativity, and continuous innovation.",
   about: [
-    "I am a B.E. Information Technology graduate from Amrutvahini College of Engineering, Sangamner, with a strong interest in software development, software testing, and quality assurance.",
-    "I have hands-on experience with React.js, JavaScript, Node.js, Express.js, REST APIs, MySQL, and PostgreSQL, along with knowledge of Core Java and Python.",
-    "Through academic and personal projects, including AgroConnectMitr and a Smart Student Risk Prediction System, I have gained practical experience in application development, API integration, database management, and problem-solving.",
-    "I am also interested in understanding how software works, identifying issues, testing functionality, and improving application quality.",
-    "As a fresher, I am looking for an opportunity where I can apply my technical knowledge, learn industry practices, collaborate with a team, and grow into a reliable software professional."
+ "I am a Full Stack Software Developer and B.E. Information Technology graduate from Amrutvahini College of Engineering, Sangamner, based in Pune, with a strong interest in building reliable web applications and delivering good software quality.",
+"I have hands-on experience with React.js, JavaScript, Node.js, Express.js, REST APIs, PostgreSQL, MySQL, and MongoDB, along with knowledge of Core Java, Python, and FastAPI.",
+"I have built and deployed complete applications, including AgroConnectMitr, a live job-matching platform for farmers and agricultural workers with authentication and role-based access, and a full stack Recipe application with CRUD features.",
+"I enjoy solving real problems: while deploying my projects, I debugged API base URL and CORS issues by inspecting browser network errors and testing endpoints in Postman.",
+"For my final-year project, I led a team building a Smart Student Risk Prediction System that combines a React and Express application with a Python FastAPI machine learning service, and I published the research paper in IJIRT.",
+"I completed a MERN stack program with Edunet Foundation / AICTE (EY GDS), working in a four-member team and using Git for version control. I also hold Scrum Master and Full Stack Web Development certifications.",
+"I am exploring prompt engineering and agentic AI to build smarter, AI-assisted applications.",
+"I am also interested in understanding how software works, identifying issues, testing functionality, and improving application quality.",
+"As a fresher, I am looking for an opportunity where I can apply my technical knowledge, learn industry practices, collaborate with a team, and grow into a reliable software professional."
   ],
   location: "Nevasa, Ahilyanagar, Maharashtra, India",
   email: "suyogdaul2807@gmail.com",
@@ -31,11 +35,11 @@ export const navlinks = [
 export const skills = [
   {
     group: "Languages",
-    items: ["Java", "Python", "JavaScript", "SQL", "HTML5", "CSS"],
+    items: ["Java", "Python", "JavaScript" ],
   },
   {
     group: "Frontend",
-    items: ["React.js", "Bootstrap", "Responsive Web Design"],
+    items: ["HTML5", "CSS3", "React.js", "Bootstrap", "Responsive Web Design"],
   },
   {
     group: "Backend",
@@ -46,7 +50,13 @@ export const skills = [
   { 
     group: "Data & Business Analytics", 
     items: ["Excel", "Power BI", "Data Analysis", "Business Analysis"] },
-  {
+  
+    {
+      group: "AI / GenAI",
+      items: ["Prompt Engineering", "Agentic AI"]
+    },
+
+    {
     group: "Core Concepts",
     items: ["Data Structures", "OOP", "DBMS", "CRUD", "Authentication"],
   },
@@ -58,8 +68,8 @@ export const skills = [
 
 export const experience = [
   {
-    company: "NextGen  with EY GDS",
-    role: "Full Stack Developer",
+    company: "EY GDS (Edunet Foundation / AICTE Program)",
+    role: "Full Stack Developer Intern– MERN Stack",
     period: "Jan 2025 - Mar 2025 (3 Months)",
     points: [
       "Completed professional MERN stack training with hands-on full-stack development.",
@@ -81,6 +91,9 @@ export const projects = [
       "Published the project in IJIRT in 2026.",
     ],
     tech: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
       "React.js",
       "Node.js",
       "Express.js",
@@ -101,6 +114,9 @@ export const projects = [
       "Deployed the frontend on Vercel and the backend on Render.",
     ],
     tech: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
       "React.js",
       "Node.js",
       "Express.js",
@@ -139,8 +155,8 @@ export const projects = [
       "Worked on the website interface and responsive design to improve the browsing experience.",
     ],
     tech: [
-      "HTML",
-      "CSS",
+      "HTML5",
+      "CSS3",
       "JavaScript",
       "Node.js",
       "Express.js",
