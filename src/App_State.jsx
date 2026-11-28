@@ -18,7 +18,7 @@ export const profile = {
   location: "Nevasa, Ahilyanagar, Maharashtra, India",
   email: "suyogdaul2807@gmail.com",
   phone: "+91 8999289354",
-  resume: "./public/Suyog_Daule_8999289354_new.pdf",
+  resume: "../public/Suyog_Raosaheb_Daule_8999289354.pdf",
   linkedin: "https://www.linkedin.com/in/suyog-daule",
   github: "https://github.com/Daulesuyog",
 };
