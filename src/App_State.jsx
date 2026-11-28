@@ -88,7 +88,6 @@ export const projects = [
       "Developed a system to identify students at risk of academic failure using attendance, marks, engagement, and learning activity data.",
       "Applied BOA for feature selection and a hybrid ECNN–ResNet model for prediction.",
       "Integrated React, Node.js, Express.js, MongoDB, and Python FastAPI for machine-learning integration.",
-      "Published the project in IJIRT in 2026.",
     ],
     tech: [
       "HTML5",
@@ -111,7 +110,6 @@ export const projects = [
       "Built a full-stack platform connecting farmers with agricultural workers through farm-job postings and applications.",
       "Developed React interfaces and REST APIs using Node.js and Express.js to manage jobs and applications.",
       "Integrated PostgreSQL and JWT-based authentication for data management and user access.",
-      "Deployed the frontend on Vercel and the backend on Render.",
     ],
     tech: [
       "HTML5",
